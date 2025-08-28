@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="409dp"
+        android:layout_height="729dp"
+        android:orientation="vertical"
+        android:background="@drawable/splash"
+        tools:layout_editor_absoluteX="1dp"
+        tools:layout_editor_absoluteY="1dp">
+
+        <LinearLayout
+            android:layout_marginTop="40dp"
+            android:layout_marginStart="25dp"
+            android:layout_width="364dp"
+            android:layout_height="310dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAlignment="center"
+                android:textSize="30sp"
+                android:textColor="@color/black"
+                android:fontFamily="sans-serif-condensed-medium"
+                android:text="Hilo Contador" />
+
+            <ImageView
+                android:id="@+id/imageTerranitro"
+                android:layout_width="match_parent"
+                android:layout_height="233dp"
+                android:layout_marginTop="30dp"
+                app:srcCompat="@drawable/terraneitor" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_marginTop="40dp"
+            android:layout_marginStart="25dp"
+            android:layout_width="364dp"
+            android:layout_height="310dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvTextoEjemplo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:text="Descripcion" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/buttonHilo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/btn_cambiar"
+                android:layout_marginTop="20dp"
+                android:text="Button" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_hilo2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/btn_cambiar2"
+                android:textColor="@color/white"
+                android:text="Button" />
+
+            <TextView
+                android:id="@+id/tvHiloAuxiliar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:text="Cambio" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
